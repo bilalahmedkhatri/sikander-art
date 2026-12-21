@@ -36,6 +36,7 @@ export const Navbar: React.FC = () => {
     { name: 'Calculator', path: '/calculate-cost' },
     { name: 'Gallery', path: '/gallery' },
     { name: 'Portfolio', path: '/portfolio' },
+    { name: 'Blog', path: '/blog' },
     { name: 'Contact', path: '/contact' },
   ];
 

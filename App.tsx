@@ -27,6 +27,7 @@ import CostCalculator from './pages/CostCalculator';
 import PrivacyPolicy from './pages/PrivacyPolicy';
 import TermsOfService from './pages/TermsOfService';
 import LogoDemo from './pages/LogoDemo';
+import Blog from './pages/Blog';
 
 const App: React.FC = () => {
   return (
@@ -55,6 +56,8 @@ const App: React.FC = () => {
                 <ContactSection />
               </div>
             } />
+            <Route path="/blog" element={<Blog />} />
+            <Route path="/blog/:slug" element={<Blog />} />
             <Route path="/services" element={<Services />} />
             <Route path="/about" element={<About />} />
             <Route path="/contact" element={<Contact />} />

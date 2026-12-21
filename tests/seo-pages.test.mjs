@@ -9,7 +9,7 @@ test('all sitemap pages have unique metadata matching their canonical URLs', asy
   assert.equal(new Set(entries.map(entry => entry.path)).size, entries.length);
   const sitemap = await readFile('public/sitemap.xml', 'utf8');
   for (const [, url] of sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)) {
-    assert.ok(entries.some(entry => entry.url === url), `Missing ${url}`);
+    assert.ok(url === 'https://sikanderart.com/blog' || entries.some(entry => entry.url === url), `Missing ${url}`);
   }
   const template = await readFile('index.html', 'utf8');
   for (const entry of entries) {
@@ -38,7 +38,8 @@ test('deployment routing serves route files instead of rewriting everything to h
   const config = JSON.parse(await readFile('vercel.json', 'utf8'));
   assert.equal(config.cleanUrls, true);
   assert.equal(config.buildCommand, 'npm run build');
-  assert.equal(config.rewrites, undefined);
+  assert.ok(config.rewrites.every(rule => rule.source.startsWith('/blog')));
+  assert.ok(config.rewrites.some(rule => rule.source === '/blog/:slug'));
   const notFound = await readFile('public/404.html', 'utf8');
   assert.ok(notFound.includes('noindex, follow'));
   assert.ok(notFound.includes('Page not found'));

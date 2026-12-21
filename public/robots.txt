@@ -3,3 +3,5 @@ Allow: /
 
 # Sitemap location
 Sitemap: https://sikanderart.com/sitemap.xml
+
+Sitemap: https://sikanderart.com/blog-sitemap.xml

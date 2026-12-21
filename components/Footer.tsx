@@ -79,7 +79,8 @@ export const Footer: React.FC = () => {
                 { name: 'Services', path: '/services' },
                 { name: 'Portfolio', path: '/portfolio' },
                 { name: 'Calculator', path: '/calculate-cost' },
-                { name: 'About', path: '/about' }
+                { name: 'Blog', path: '/blog' },
+                  { name: 'About', path: '/about' }
               ].map((item) => (
                 <li key={item.name} className="perspective-sm">
                   <Link
