@@ -4,8 +4,8 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "functions": {
-    "api/blog.ts": {
-      "includeFiles": "dist/index.html",
+    "api/blog.mjs": {
+      "includeFiles": "{dist/index.html,dist-ssr/**}",
       "maxDuration": 30
     }
   },

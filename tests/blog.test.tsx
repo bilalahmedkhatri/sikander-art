@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import React from 'react';
 import {renderToStaticMarkup} from 'react-dom/server';
-import {handler} from '../api/blog';
+import {handler} from '../server/blog-handler';
 import {blogHtml,scriptJson} from '../server/blog-html';
 import {safeLink,blogUrl,type Post} from '../components/blog/model';
 import BlogDocument from '../components/blog/BlogDocument';

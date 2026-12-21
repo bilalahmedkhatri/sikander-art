@@ -1,5 +1,5 @@
-import { getPublishedPost, listPublishedPosts, listPublishedSlugs } from '../server/blog.js';
-import { blogHtml } from '../server/blog-html.js';
+import { getPublishedPost, listPublishedPosts, listPublishedSlugs } from './blog.js';
+import { blogHtml } from './blog-html.js';
 import type { BlogData } from '../components/blog/model.js';
 
 const headers = {'Cache-Control':'no-store','X-Content-Type-Options':'nosniff'};

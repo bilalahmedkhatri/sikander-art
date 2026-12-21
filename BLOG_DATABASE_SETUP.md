@@ -24,7 +24,7 @@ Existing creator/category IDs, rows, uniqueness, RLS and sequences remain intact
 - `/api/blog`: JSON listing; accepts `page`, `category` or `slug`.
 - `/blog-sitemap.xml`: published article sitemap, advertised in robots.txt.
 
-The Vercel function includes the built Vite HTML shell. Existing static routes retain their original routing. Client navigation reuses server-provided blog data and refreshes metadata. Uploaded images, avatars, audio, video and file attachments use registered public URLs directly; B2 images are not proxied through Next.js. Standard Tiptap nodes, custom uploaded media, tables and per-image alt text/attribution are supported without executing stored HTML.
+Vite also bundles the server renderer into dist-ssr; the Vercel Node adapter includes that bundle and the built HTML shell. The build tests the compiled production entry point before deployment. Existing static routes retain their original routing. Client navigation reuses server-provided blog data and refreshes metadata. Uploaded images, avatars, audio, video and file attachments use registered public URLs directly; B2 images are not proxied through Next.js. Standard Tiptap nodes, custom uploaded media, tables and per-image alt text/attribution are supported without executing stored HTML.
 
 Publishing remains in the existing dashboard, using SikanderArt's existing creator and categories. No sample articles are seeded into production.
 

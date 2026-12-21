@@ -5,14 +5,15 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build && node scripts/build-pages.mjs",
+    "build": "vite build && node scripts/build-pages.mjs && vite build --ssr server/blog-handler.ts --outDir dist-ssr && node --test tests/blog-function.test.mjs",
     "test:seo": "node --test tests/seo-pages.test.mjs",
     "test:calculator": "node --test tests/calculator.test.mjs",
     "preview": "vite preview",
     "lint": "tsc --noEmit",
     "test:blog": "tsx --test tests/blog.test.tsx",
     "db:blog:check": "node scripts/migrate-blog.mjs",
-    "db:blog:apply": "node scripts/migrate-blog.mjs --apply"
+    "db:blog:apply": "node scripts/migrate-blog.mjs --apply",
+    "test:blog:function": "node --test tests/blog-function.test.mjs"
   },
   "dependencies": {
     "@fontsource/playfair-display": "^5.3.0",
