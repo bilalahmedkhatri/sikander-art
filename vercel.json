@@ -2,5 +2,25 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "functions": {
+    "api/blog.ts": {
+      "includeFiles": "dist/index.html",
+      "maxDuration": 30
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/blog",
+      "destination": "/api/blog?view=html"
+    },
+    {
+      "source": "/blog/:slug",
+      "destination": "/api/blog?view=html&slug=:slug"
+    },
+    {
+      "source": "/blog-sitemap.xml",
+      "destination": "/api/blog?sitemap=1"
+    }
+  ]
 }
