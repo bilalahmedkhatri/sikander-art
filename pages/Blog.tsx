@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { useLocation } from 'react-router-dom';
-import BlogContent from '../components/blog/BlogContent';
-import { type BlogData, pageMetadata } from '../components/blog/model';
+import BlogContent from '../components/blog/BlogContent.js';
+import { type BlogData, pageMetadata } from '../components/blog/model.js';
 
 type Initial = { key: string; data: BlogData; status: number };
 declare global { interface Window { __BLOG_DATA__?: Initial } }

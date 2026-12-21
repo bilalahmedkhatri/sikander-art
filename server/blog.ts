@@ -1,5 +1,5 @@
 import postgres from 'postgres';
-import type { Post as BlogPost, Category } from '../components/blog/model';
+import type { Post as BlogPost, Category } from '../components/blog/model.js';
 
 type BlogSql = ReturnType<typeof postgres>;
 type BlogTransaction = postgres.TransactionSql;

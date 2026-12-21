@@ -1,5 +1,5 @@
 import React from 'react';
-import {type Asset,type ImageDetails,mediaUrl,safeLink} from './model';
+import {type Asset,type ImageDetails,mediaUrl,safeLink} from './model.js';
 export function BlogImage({ asset, details, featured = false }: { asset: Asset; details?: ImageDetails; featured?: boolean }) {
   const src = mediaUrl(asset.public_url);
   if (!src || !asset.media_type.startsWith('image/') || asset.media_type === 'image/svg+xml') return null;

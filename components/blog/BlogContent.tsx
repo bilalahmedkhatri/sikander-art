@@ -1,7 +1,7 @@
 import React from 'react';
-import BlogDocument from './BlogDocument';
-import {BlogImage} from './BlogImage';
-import { type BlogData, type Asset, type ImageDetails, blogUrl, mediaUrl, safeLink, imageDetails } from './model';
+import BlogDocument from './BlogDocument.js';
+import {BlogImage} from './BlogImage.js';
+import { type BlogData, type Asset, type ImageDetails, blogUrl, mediaUrl, safeLink, imageDetails } from './model.js';
 
 export default function BlogContent({ data, status = 200 }: { data: BlogData; status?: number }) {
   const post = data.post;

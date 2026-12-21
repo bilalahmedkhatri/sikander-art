@@ -1,7 +1,7 @@
 import React, { Fragment, type ReactNode } from 'react';
 
-import {BlogImage} from './BlogImage';
-import {mediaUrl,safeLink,type ImageDetails,type Asset} from './model';
+import {BlogImage} from './BlogImage.js';
+import {mediaUrl,safeLink,type ImageDetails,type Asset} from './model.js';
 type Node = { type?: string; text?: string; attrs?: Record<string, unknown>; marks?: { type: string; attrs?: Record<string, unknown> }[]; content?: Node[] };
 function youtubeId(value: unknown): string | null {
   if (typeof value !== 'string') return null;

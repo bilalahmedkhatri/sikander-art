@@ -2,8 +2,8 @@ import React from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
-import BlogContent from '../components/blog/BlogContent';
-import { type BlogData, pageMetadata } from '../components/blog/model';
+import BlogContent from '../components/blog/BlogContent.js';
+import { type BlogData, pageMetadata } from '../components/blog/model.js';
 import { applyMetadata } from '../scripts/html-metadata.mjs';
 let template: Promise<string> | undefined;
 export function scriptJson(value: unknown) { return JSON.stringify(value).replace(/</g,'\\u003c').replace(/\u2028/g,'\\u2028').replace(/\u2029/g,'\\u2029'); }

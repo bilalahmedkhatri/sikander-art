@@ -1,6 +1,6 @@
-import { getPublishedPost, listPublishedPosts, listPublishedSlugs } from '../server/blog';
-import { blogHtml } from '../server/blog-html';
-import type { BlogData } from '../components/blog/model';
+import { getPublishedPost, listPublishedPosts, listPublishedSlugs } from '../server/blog.js';
+import { blogHtml } from '../server/blog-html.js';
+import type { BlogData } from '../components/blog/model.js';
 
 const headers = {'Cache-Control':'no-store','X-Content-Type-Options':'nosniff'};
 const slugPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
